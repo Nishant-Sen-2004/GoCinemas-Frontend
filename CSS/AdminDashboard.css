@@ -1,0 +1,128 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial, sans-serif;}
+
+  body{
+    display:flex;
+    background:#f5f5f7;
+  }
+
+  /* SIDEBAR */
+  .sidebar{
+    width:260px;
+    height:100vh;
+    background:#1e1e1e;
+    color:#fff;
+    position:fixed;
+    padding-top:25px;
+    transition:.3s;
+  }
+  .sidebar h2{
+    text-align:center;
+    margin-bottom:25px;
+    font-size:22px;
+  }
+  .sidebar a{
+    display:block;
+    padding:14px 25px;
+    color:#ccc;
+    text-decoration:none;
+    font-size:15px;
+    transition:.2s;
+  }
+  .sidebar a:hover{
+    background:#2563eb;
+    color:#fff;
+  }
+
+  /* MOBILE */
+  .menu-btn{
+    display:none;
+    position:absolute;
+    top:15px; left:15px;
+    background:#111;
+    padding:10px 15px;
+    color:white;
+    cursor:pointer;
+    border-radius:4px;
+    z-index:1000;
+  }
+  @media(max-width:768px){
+    .sidebar{left:-260px;}
+    .sidebar.active{left:0;}
+    .menu-btn{display:block;}
+  }
+
+  /* MAIN CONTENT */
+  .main{
+    margin-left:260px;
+    padding:25px;
+    width:100%;
+    transition:.3s;
+  }
+  @media(max-width:768px){
+    .main{margin-left:0;}
+  }
+
+  h1{
+    margin-bottom:20px;
+    color:#2563eb;
+  }
+
+  /* CARDS */
+  .cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(220px, 1fr));
+    gap:20px;
+  }
+
+  .card{
+    background:white;
+    padding:20px;
+    border-radius:12px;
+    box-shadow:0 3px 8px rgba(0,0,0,0.1);
+    text-align:center;
+  }
+
+  .card h3{
+    color:#333;
+    margin-bottom:10px;
+  }
+
+  .card p{
+    font-size:22px;
+    font-weight:bold;
+    color:#2563eb;
+  }
+
+  /* TABLE */
+  table{
+    margin-top:30px;
+    width:100%;
+    border-collapse:collapse;
+    background:white;
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 3px 8px rgba(0,0,0,0.1);
+  }
+
+  th{
+    background:#2563eb;
+    color:white;
+    padding:14px;
+    text-align:left;
+  }
+  td{
+    padding:12px;
+    border-bottom:1px solid #eee;
+  }
+
+  @media(max-width:600px){
+    table, thead, tbody, th, td, tr{
+      display:block;
+    }
+    th{display:none;}
+    td{
+      border:none;
+      padding:10px;
+      border-bottom:1px solid #ddd;
+    }
+  }

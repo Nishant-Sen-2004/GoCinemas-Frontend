@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CineBook UI</title>
+  <link rel="stylesheet" href="/CSS/home.css">
+</head>
+
+<body>
+  <header>
+    <div class="logo">🎬 GoCinemas 🎬</div>
+    <nav>
+      <a href="home.html">Movies</a>
+      <a href="AdminDashboard.html">Admin</a>
+    </nav>
+    <div class="auth-buttons">
+      <button class="login" onclick="location.href='login.html'">Login</button>
+      <button class="register" onclick="location.href='register.html'">Register</button>
+    </div>
+  </header>
+
+  <div class="search-section">
+    <input type="text" placeholder="Search for movies..." id="searchInput" />
+
+    <select id="genreFilter">
+      <option value="">All Genres</option>
+      <option value="Sci-Fi">Sci-Fi</option>
+      <option value="Action">Action</option>
+      <option value="Adventure">Adventure</option>
+    </select>
+
+    <select id="ratingFilter">
+      <option value="">Any Rating</option>
+      <option value="4.5">4.5+</option>
+      <option value="4.6">4.6+</option>
+      <option value="4.7">4.7+</option>
+    </select>
+
+    <select id="timeFilter">
+      <option value="">Any Time</option>
+      <option value="morning">Morning</option>
+      <option value="afternoon">Afternoon</option>
+      <option value="evening">Evening</option>
+    </select>
+  </div>
+
+  <h2>Now Showing</h2>
+  <div class="movie-grid" id="movieGrid"></div>
+
+  <!-- ✅ SCRIPTS -->
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  <script src="/JS/api.js"></script>
+  <script src="/JS/home.js"></script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login - GoCinemas</title>
+  <link rel="stylesheet" href="/CSS/login.css">
+
+</head>
+<body>
+  <div class="login-container">
+    <h1>Login</h1>
+    <form id="loginForm">
+      <div class="form-group">
+        <label for="username">Email or Username</label>
+        <input type="text" id="username" placeholder="Enter email or username" required>
+      </div>
+      <div class="form-group">
+        <label for="password">Password</label>
+        <input type="password" id="password" placeholder="Enter password" required>
+      </div>
+      <div class="form-group">
+        <button type="submit">Login</button>
+      </div>
+      <div class="form-message" id="loginMessage"></div>
+    </form>
+    <div class="form-links">
+      <p>Don't have an account? <a href="register.html">Register here</a></p>
+      <a href="home.html">Back to Home</a>
+    </div>
+  </div>
+
+  <script src="/JS/login.js"></script>
+</body>
+</html>
